@@ -5,9 +5,9 @@ import { Reveal } from '@/components/ui/Reveal'
 export function BookingBanner({ appsHref = '#apps' }: { appsHref?: string }) {
   return (
     <section id="ready" aria-labelledby="ready-title" className="on-dark relative isolate overflow-hidden bg-night text-white">
-      <div className="absolute inset-x-0 bottom-0 -z-10 h-[clamp(300px,92vw,560px)] lg:inset-0 lg:h-auto">
-        <ScenePlate scene="banner" sizes="(min-width:1024px) 100vw, 200vw" pos={[50, 62]} posMobile={[90, 60]} alt="TRANSLINK CARGO container truck driving away from a container port at golden hour" />
-        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,#04182b_0%,transparent_32%)] lg:bg-[linear-gradient(90deg,rgb(3_19_38/0.7),rgb(3_19_38/0.25)_40%,transparent_55%)]" />
+      <div className="absolute inset-x-0 bottom-0 -z-10 h-[clamp(300px,92vw,560px)] max-lg:[mask-image:linear-gradient(180deg,transparent,#000_34%)] lg:inset-0 lg:h-auto">
+        <ScenePlate scene="banner" sizes="(min-width:1024px) 100vw, 200vw" pos={[50, 62]} posMobile={[98, 60]} alt="TRANSLINK CARGO container truck driving away from a container port at golden hour" />
+        <div className="pointer-events-none absolute inset-0 lg:bg-[linear-gradient(90deg,rgb(3_19_38/0.7),rgb(3_19_38/0.25)_40%,transparent_55%)]" />
       </div>
       <div className="wrap flex flex-col justify-center max-lg:pt-16 max-lg:pb-[clamp(290px,86vw,540px)] lg:h-[max(600px,min(52vw,860px))]">
         <div className="lg:max-w-[52%]">

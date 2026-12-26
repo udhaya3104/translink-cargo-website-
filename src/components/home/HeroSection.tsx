@@ -30,11 +30,11 @@ export function HeroSection() {
 
   return (
     <section aria-labelledby="hero-title" className="on-dark relative isolate flex flex-col overflow-hidden bg-night text-white max-lg:min-h-[min(780px,calc(100svh-var(--header)))] lg:h-[clamp(540px,36.65vw,780px)] lg:justify-center">
-      <div className="absolute inset-x-0 bottom-0 -z-10 h-[clamp(290px,47%,430px)] lg:inset-0 lg:h-auto">
+      <div className="absolute inset-x-0 bottom-0 -z-10 h-[clamp(290px,47%,430px)] max-lg:[mask-image:linear-gradient(180deg,transparent,#000_34%)] lg:inset-0 lg:h-auto">
         <div className="a-settle absolute inset-0">
           <Plate def={heroPlate} priority sizes="(min-width: 1024px) 100vw, 140vw" alt="White container truck with a teal TRANSLINK CARGO container driving past an illuminated port at dusk" pos={[50, 50]} posMobile={[83, 50]} onReady={onReady} />
         </div>
-        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,#04182b_0%,transparent_34%)] lg:bg-[linear-gradient(90deg,rgb(3_19_38/0.62),rgb(3_19_38/0.2)_36%,transparent_52%)]" />
+        <div className="pointer-events-none absolute inset-0 lg:bg-[linear-gradient(90deg,rgb(3_19_38/0.62),rgb(3_19_38/0.2)_36%,transparent_52%)]" />
       </div>
       <div className="wrap max-lg:pt-9 max-lg:pb-[clamp(300px,48%,440px)]">
         <div className="lg:max-w-[46%]">

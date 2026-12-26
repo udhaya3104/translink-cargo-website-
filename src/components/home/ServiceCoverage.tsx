@@ -54,10 +54,10 @@ export function ServiceCoverage() {
 
   return (
     <section id="coverage" ref={root} aria-labelledby="coverage-title" className="relative isolate overflow-hidden bg-[#06223a]">
-      <div className="absolute inset-x-0 bottom-0 -z-10 h-[clamp(320px,96vw,560px)] lg:inset-0 lg:h-auto">
+      <div className="absolute inset-x-0 bottom-0 -z-10 h-[clamp(320px,96vw,560px)] max-lg:[mask-image:linear-gradient(180deg,transparent,#000_34%)] lg:inset-0 lg:h-auto">
         <Plate def={coveragePlate} sizes="(min-width:1024px) 100vw, 180vw" pos={[100, 50]} posMobile={[88, 60]} alt="Illustrated coastal route linking a port, a container terminal and a warehouse, with a TRANSLINK CARGO truck on the road" onReady={onReady} />
         <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,#14527c,#4197bd_55%,#62bcd3)] mix-blend-multiply" />
-        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,#06223a_0%,transparent_26%)] lg:bg-[radial-gradient(46%_60%_at_74%_56%,rgb(25_229_196/.16),transparent),linear-gradient(90deg,rgb(4_24_43/.9)_10%,rgb(4_24_43/.5)_34%,transparent_56%)]" />
+        <div className="pointer-events-none absolute inset-0 lg:bg-[radial-gradient(46%_60%_at_74%_56%,rgb(25_229_196/.16),transparent),linear-gradient(90deg,rgb(4_24_43/.9)_10%,rgb(4_24_43/.5)_34%,transparent_56%)]" />
       </div>
       <div className="wrap flex flex-col justify-center max-lg:pt-14 max-lg:pb-[clamp(320px,94vw,560px)] lg:h-[max(600px,min(56.28vw,900px))]">
         <Reveal className="lg:max-w-[41%]">

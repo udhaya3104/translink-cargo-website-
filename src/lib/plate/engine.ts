@@ -355,8 +355,10 @@ export class PlateEngine {
     // Drop resolution once if the device cannot keep up.
     if (dt > 0.03) this.slow++
     else if (this.slow > 0) this.slow -= 0.25
-    if (this.slow > 45 && this.dpr > 0.8) {
-      this.dpr = Math.max(0.75, this.dpr * 0.72)
+    // Dense phone screens keep more, or the artwork would look blurred.
+    const floor = window.devicePixelRatio >= 2 ? 1.1 : 0.75
+    if (this.slow > 45 && this.dpr > floor + 0.05) {
+      this.dpr = Math.max(floor, this.dpr * 0.72)
       this.slow = 0
       this.resize()
     }

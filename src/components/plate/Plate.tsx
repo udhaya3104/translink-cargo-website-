@@ -68,7 +68,7 @@ export function Plate({ def, sizes, alt, priority, pos = [50, 50], posMobile, cl
       try {
         const { PlateEngine } = await import('@/lib/plate/engine')
         if (gone || !near) return
-        const e = new PlateEngine(def, el, desktop.matches ? maxDpr : Math.min(maxDpr, 1.4))
+        const e = new PlateEngine(def, el, desktop.matches ? maxDpr : 2)
         engine = e
         setView()
         await e.load()
